@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Rafi Jafferi 👋
 
-<!--
-**RafiJafferi/RafiJafferi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBA student in **Business Analytics** based in Karachi, Pakistan 🇵🇰.
+I turn data into clear business insights and share what I learn along the way.
 
-Here are some ideas to get you started:
+## 🛠️ Skills and tools
+- **Excel:** formulas, pivot tables, dashboards
+- **Python:** data cleaning and analysis (pandas, matplotlib)
+- **Power BI:** interactive dashboards and reports
+- **Data analysis:** survey analysis, visualisation, reporting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 What you'll find here
+- Business analytics projects from my MBA
+- Dashboards and data analysis case studies
+- Notes from my learning journey
+
+## 🎯 Currently
+- Studying Business Analytics
+- Building my project portfolio
+- Learning more advanced Python and Power BI
+
+## 📫 Connect with me
+- LinkedIn: [Syed Muhammad Rafi Jafferi](https://www.linkedin.com/in/syed-muhammad-rafi-jafferi)
+
+---
+*Thanks for visiting. Feedback and ideas are always welcome!*
